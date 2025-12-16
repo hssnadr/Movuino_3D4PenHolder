@@ -1,0 +1,4 @@
+(version 1)
+(rule "class 1:1"
+  (condition "A.NetClass == 'pcbway_smallest' && B.NetClass == 'pcbway_smallest'")
+  (constraint clearance (min 0.1016mm)))
